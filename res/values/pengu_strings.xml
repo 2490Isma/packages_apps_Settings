@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2022 The Android Open Source Project
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+
+<resources>
+     <!-- Others Page -->
+    <string name="other_setting">More</string>
+
+     <!-- Model and Hardware -->
+    <string name="net_info">Network</string>
+    <string name="mod_info">@string/model_info</string>
+    <string name="id_info">Identifiers</string>
+    <string name="model_summary">Model, phone number, IMEI, etc</string>
+    <string name="model_name">Device status</string>
+    <string name="legal_summary">Licenses and legal</string>
+
+     <!-- Home -->
+     <string name="wellbeing">Digital Wellbeing</string>
+
+     <!-- Black theme -->
+     <string name="system_black_theme_title">Use Black theme</string>
+     <string name="system_black_theme_summary">Force black background colors</string>
+
+     <!-- Dynamic island -->
+    <string name="dynamic_island_title">Dynamic Island</string>
+    <string name="dynamic_island_summary">Show media, alarms and other activity in a pill around the camera cutout</string>
+    <string name="dynamic_island_customization_title">Dynamic Island Customization</string>
+    <string name="dynamic_island_width_scale_title">Width Scale</string>
+    <string name="dynamic_island_height_scale_title">Height Scale</string>
+    <string name="dynamic_island_popup_color_mode_title">Popup background</string>
+    <string name="dynamic_island_popup_color_mode_summary">Choose how expanded popups look: default, blurred wallpaper, or solid black</string>
+    <string name="dynamic_island_popup_color_mode_entry_default">Default</string>
+    <string name="dynamic_island_popup_color_mode_entry_blur">Blur</string>
+    <string name="dynamic_island_popup_color_mode_entry_solid_black">Solid black</string>
+    <string name="dynamic_island_features_title">Features</string>
+    <string name="dynamic_island_media_controls_title">Media controls</string>
+    <string name="dynamic_island_media_controls_summary">Show playback controls and artwork in the island</string>
+    <string name="dynamic_island_screen_recording_title">Screen recording</string>
+    <string name="dynamic_island_screen_recording_summary">Show the recording timer and controls in the island</string>
+    <string name="dynamic_island_alarms_title">Alarms</string>
+    <string name="dynamic_island_alarms_summary">Show your next alarm or active alarm notification in the island</string>
+    <string name="dynamic_island_flashlight_title">Flashlight</string>
+    <string name="dynamic_island_flashlight_summary">Show flashlight status in the island when it is enabled</string>
+    <string name="dynamic_island_stopwatch_title">Stopwatch</string>
+    <string name="dynamic_island_stopwatch_summary">Show stopwatch progress and controls in the island</string>
+    <string name="dynamic_island_live_updates_title">Live updates</string>
+    <string name="dynamic_island_live_updates_summary">Show apps\u2019 live updates, like timers, navigation and deliveries, in the island instead of the status bar</string>
+    <string name="dynamic_island_live_scores_title">Live scores</string>
+    <string name="dynamic_island_live_scores_summary">Show live scores for sports in the island for apps that give live score notification.</string>
+    <string name="dynamic_island_lyrics_title">Show lyrics</string>
+    <string name="dynamic_island_lyrics_summary">Show lyrics for supported apps in a card below the music card in the island</string>
+    <string name="dynamic_island_footer_title">About Dynamic Island</string>
+    <string name="dynamic_island_intro">Turn on Dynamic island and choose the features you want in the centered chip.</string>
+
+    <string name="depth_wallpaper_bottom_fade_title">Bottom fade</string>
+    <string name="depth_wallpaper_bottom_fade_summary">Fade out the wallpaper at the bottom</string>
+    <string name="depth_wallpaper_fade_curve_title">Fade curve</string>
+    <string name="depth_wallpaper_fade_curve_summary">Adjust the fade curve of the wallpaper</string>
+    <string name="depth_wallpaper_bottom_inset_title">Bottom inset</string>
+    <string name="depth_wallpaper_bottom_inset_summary">Adjust the inset of the wallpaper at the bottom</string>
+
+    <!-- Dynamic island: lock screen and system events -->
+    <string name="dynamic_island_events_title">System events</string>
+    <string name="dynamic_island_lockscreen_title">Show on lock screen</string>
+    <string name="dynamic_island_lockscreen_summary">Keep the island on the lock screen</string>
+    <string name="dynamic_island_cards_title">Cards</string>
+    <string name="dynamic_island_engine_category_title">Island</string>
+    <string name="dynamic_island_engine_title">Island style</string>
+    <string name="dynamic_island_engine_penguin">Penguin</string>
+    <string name="dynamic_island_engine_lunaris">Lunaris Bar</string>
+    <string name="dynamic_island_lunaris_bar_summary">Appearance, colors, music, motion and cards of Lunaris Bar</string>
+    <string name="media_seekbar_style_title">Media seekbar style</string>
+    <string name="media_seekbar_style_default">Default</string>
+    <string name="media_seekbar_style_waveform">Waveform</string>
+    <string name="media_seekbar_style_glowing">Glowing</string>
+    <string name="media_seekbar_style_gradient_wave">Gradient wave</string>
+    <string name="media_seekbar_style_cos">COS</string>
+    <string name="media_seekbar_style_comet_trail">Comet trail</string>
+    <string name="dynamic_island_cos_glass_title">ColorOS glass cards</string>
+    <string name="dynamic_island_cos_glass_summary">Open cards as ColorOS 17 style frosted glass live cards</string>
+    <string name="dynamic_island_cover_cutout_title">Cover camera cutout</string>
+    <string name="dynamic_island_cover_cutout_summary">Open cards over the camera instead of below it</string>
+    <string name="dynamic_island_card_top_offset_title">Top offset</string>
+    <string name="dynamic_island_card_side_margin_title">Left and right margin</string>
+    <string name="dynamic_island_card_padding_title">Inner padding</string>
+    <string name="dynamic_island_card_padding_summary">Extra space inside the cards</string>
+    <string name="dynamic_island_redesigned_media_title">Redesigned media card</string>
+    <string name="dynamic_island_redesigned_media_summary">Show the playing app and its extra buttons, like favourite and shuffle</string>
+    <string name="dynamic_island_battery_title">Charging</string>
+    <string name="dynamic_island_battery_summary">Show charging details when a charger is connected</string>
+    <string name="dynamic_island_unlock_title">Unlock</string>
+    <string name="dynamic_island_unlock_summary">Show a moment when the phone is unlocked with biometrics</string>
+    <string name="dynamic_island_bluetooth_title">Bluetooth devices</string>
+    <string name="dynamic_island_bluetooth_summary">Show connected headphones and their battery</string>
+    <string name="dynamic_island_calls_title">Calls</string>
+    <string name="dynamic_island_calls_summary">Show incoming and ongoing calls</string>
+    <string name="dynamic_island_notifications_title">Notifications</string>
+    <string name="dynamic_island_notifications_summary">Show new notifications in the island</string>
+    <string name="dynamic_island_ongoing_activities_title">Ongoing activities</string>
+    <string name="dynamic_island_ongoing_activities_summary">Show promoted ongoing notifications</string>
+    <string name="dynamic_island_hotspot_title">Hotspot</string>
+    <string name="dynamic_island_hotspot_summary">Show when the hotspot is on and who is connected</string>
+    <string name="dynamic_island_vpn_title">VPN</string>
+    <string name="dynamic_island_vpn_summary">Show when a VPN connects</string>
+    <string name="dynamic_island_ringer_title">Sound mode</string>
+    <string name="dynamic_island_ringer_summary">Show changes between ring, vibrate and silent</string>
+    <string name="dynamic_island_clipboard_title">Clipboard</string>
+    <string name="dynamic_island_clipboard_summary">Show copied text</string>
+    <string name="dynamic_island_timer_title">Timers</string>
+    <string name="dynamic_island_timer_summary">Show running timers</string>
+    <string name="dynamic_island_audio_recording_title">Audio recording</string>
+    <string name="dynamic_island_audio_recording_summary">Show when an app records audio</string>
+    <string name="dynamic_island_now_playing_title">Now playing</string>
+    <string name="dynamic_island_now_playing_summary">Show songs recognised by Now Playing</string>
+    <string name="dynamic_island_recent_apps_title">Recent apps</string>
+    <string name="dynamic_island_recent_apps_summary">Show the app you switched from</string>
+
+    <string name="penguin_laboratory_title">Penguin Laboratory</string>
+    <string name="penguin_laboratory_summary">Styles, experiments, edge lighting and more</string>
+
+    <!-- Taskbar settings (tablets) -->
+    <string name="taskbar_settings_title">Taskbar</string>
+    <string name="taskbar_settings_summary">Reveal timing and desktop dock style</string>
+    <string name="taskbar_behaviour_category">Auto-hide</string>
+    <string name="taskbar_autohide_title">Auto-hide taskbar</string>
+    <string name="taskbar_autohide_summary">Hide the taskbar over apps until you swipe up or point at the bottom edge. Off, it always shows. Desktop mode keeps its own choice in the taskbar menu</string>
+    <string name="taskbar_hover_delay_title">Reveal delay on hover</string>
+    <string name="taskbar_hover_delay_summary">How long the pointer rests at the bottom edge before the hidden taskbar appears</string>
+    <string name="taskbar_autohide_timeout_title">Hide after</string>
+    <string name="taskbar_autohide_timeout_summary">How long the taskbar stays up after you stop using it</string>
+    <string name="taskbar_unit_ms">ms</string>
+    <string name="taskbar_unit_s">s</string>
+    <string name="taskbar_dock_category">Desktop mode</string>
+    <string name="taskbar_dock_title">macOS-style dock</string>
+    <string name="taskbar_dock_summary">Show the taskbar as a floating dock as wide as its apps, like the tablet dock. The dock always auto-hides</string>
+    <string name="taskbar_dock_bounce_title">Bounce on hover</string>
+    <string name="taskbar_dock_bounce_summary">App icons hop when the pointer moves over them</string>
+    <string name="taskbar_dock_blur_title">Blur intensity</string>
+    <string name="taskbar_dock_blur_summary">How much the dock\'s glass blurs what is behind it. At 0% it is clear glass, still bending what is behind its rim</string>
+</resources>

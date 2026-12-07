@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
+    <color name="pengu_crd_bg">@androidprv:color/materialColorSurfaceBright</color>
+    <color name="textCol">#FFFFFF</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Penguin maintainer -->
+    <string name="maintainer">Maintainer</string>
+    <string name="maintainer_official">Official maintainer</string>
+    <string name="maintainer_unofficial"><xliff:g id="maintainer" example="Saikiran">%1$s</xliff:g> (unofficial build)</string>
+    <string name="maintainer_unofficial_build">Unofficial build</string>
+    <string name="maintainer_unknown">Unknown</string>
+    <string name="penguin_maintainer" translatable="false">Ism@.R \"God bless you\"</string>
+
+    <!-- Fingerprint: screen-off unlock while the screen-off fingerprint icon is on -->
+    <string name="screen_off_unlock_udfps_icon_summary">Off while the fingerprint icon shows with the screen off</string>
+
+    <!-- Screen-off gestures: double tap while single tap on the dark screen (Laboratory > Styles) is on -->
+    <string name="gestures_double_tap_single_tap_on_summary">Off while a single tap on the dark screen is on</string>
+</resources>
